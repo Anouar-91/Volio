@@ -1,0 +1,28 @@
+# macOS et Xcode
+.DS_Store
+._*
+*.xcuserstate
+xcuserdata/
+DerivedData/
+
+# Compilation et distribution
+.build/
+.build-*/
+build/
+*.app/
+*.dSYM/
+*.xcarchive/
+*.zip
+*.dmg
+*.pkg
+*.o
+.swiftpm/
+
+# Configuration personnelle et signature
+.env
+.env.*
+*.pem
+*.p12
+*.mobileprovision
+*.provisionprofile
+*.key

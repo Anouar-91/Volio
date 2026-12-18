@@ -1,0 +1,49 @@
+VOLIO     /     1.0 bêta     /     macOS 14.4 et versions ultérieures
+Mixeur de la barre des menus • Mac Intel et Apple Silicon
+
+PREMIÈRE UTILISATION
+
+1. Si Volio tourne déjà, quitte-le avant de le déplacer. Glisse Volio.app
+   dans Applications. Double-clique sur Volio puis clique sur les trois
+   curseurs en haut de ton écran. Volio n’apparaît pas dans le Dock.
+2. Lance une vidéo ou de la musique dans deux applications distinctes.
+   Laisse-les sur la sortie audio par défaut du Mac.
+3. Baisse un seul curseur. macOS peut demander d’accéder à l’audio du
+   système. Seule l’autorisation audio est nécessaire. Le traitement
+   est local et en direct. Volio ne sauvegarde ni n’envoie tes sons.
+4. Si macOS demande de relancer Volio, accepte puis rouvre l’app.
+   Tu peux aussi ouvrir la roue dentée de Volio et cliquer sur Réessayer.
+
+UTILISATION
+
+• La valeur est relative au volume de l’app. Un niveau de 100 % rend à
+  l’app sa lecture d’origine. Volio ne modifie pas le volume général du Mac.
+• Le haut-parleur coupe le son. Clique à nouveau pour retrouver le niveau.
+• Un clic sur le pourcentage rétablit le niveau d’origine de cette app.
+• Volio mémorise les niveaux et les sourdines sur ce Mac. Les réglages
+  permettent de tout réinitialiser et d’activer l’ouverture à la connexion.
+• Quitter rétablit la lecture directe de toutes les apps. Pense à baisser
+  le son dans l’app source si son niveau d’origine est élevé.
+
+EN CAS DE BESOIN
+
+• Aucune app dans la liste ? Lance une lecture et vérifie que l’app utilise
+  la sortie par défaut du Mac. Les onglets d’un même navigateur partagent
+  un réglage. Certaines sources WebKit peuvent apparaître sous « WebKit ».
+• Le curseur n’agit pas ou l’app est devenue silencieuse ? Clique sur son
+  pourcentage ou quitte Volio pour rétablir le son direct. Vérifie ensuite
+  Réglages Système > Confidentialité et sécurité > Enregistrement de l’écran
+  et de l’audio du système. Seul l’accès à l’audio du système est utile.
+  Si l’accès a changé, quitte puis relance Volio.
+• Essaie d’abord les haut-parleurs du Mac, sans autre mixeur actif. Le son
+  protégé, les périphériques atypiques, certains appels et les changements
+  de sortie peuvent limiter le mixage. Une courte coupure ou un bref retour
+  au son d’origine est possible à la reconnexion ou à la reprise.
+• Cette bêta est signée localement. Elle n’est pas notariée par Apple.
+  macOS peut bloquer une copie téléchargée. Si tu as un doute, utilise la
+  copie compilée localement ou vérifie le code source avant de la compiler.
+
+AIDE APPLE
+
+https://support.apple.com/fr-fr/guide/mac-help/mchld6aa7d23/mac
+https://support.apple.com/fr-fr/102445
